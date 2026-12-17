@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "base_url": "https://raw.githubusercontent.com/Tree-Junkyard/wall/main/",
+  "collections": [
+    {
+      "id": "a17_depth",
+      "title": "Android 17 Depth",
+      "cover_thumb": "elx_01_691a6cb0_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "elx_01_691a6cb0",
+          "title": "Nimbus Horizon Depth",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1440x3121",
+          "full_file": "elx_01_691a6cb0.webp",
+          "thumb_file": "elx_01_691a6cb0_thumb.webp"
+        },
+        {
+          "id": "elx_02_3f42318b",
+          "title": "Coral Studio Duo",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1440x3176",
+          "full_file": "elx_02_3f42318b.webp",
+          "thumb_file": "elx_02_3f42318b_thumb.webp"
+        },
+        {
+          "id": "elx_04_85d708b5",
+          "title": "Magenta Silhouette",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1024x2048",
+          "full_file": "elx_04_85d708b5.webp",
+          "thumb_file": "elx_04_85d708b5_thumb.webp"
+        },
+        {
+          "id": "elx_05_171b832e",
+          "title": "Cobalt Aura Art",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1440x2556",
+          "full_file": "elx_05_171b832e.webp",
+          "thumb_file": "elx_05_171b832e_thumb.webp"
+        }
+      ]
+    },
+    {
+      "id": "elixir_automotive_retro",
+      "title": "Automotive & Retro",
+      "cover_thumb": "elx_06_265089be_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "elx_06_265089be",
+          "title": "Track Coupe Obsidian",
+          "subtitle": "Project Elixir Cloud \u00b7 Automotive",
+          "resolution": "1440x3200",
+          "full_file": "elx_06_265089be.webp",
+          "thumb_file": "elx_06_265089be_thumb.webp"
+        },
+        {
+          "id": "elx_07_8a8b589d",
+          "title": "Pastel Horizon Bus",
+          "subtitle": "Project Elixir Cloud \u00b7 Retro",
+          "resolution": "1440x2880",
+          "full_file": "elx_07_8a8b589d.webp",
+          "thumb_file": "elx_07_8a8b589d_thumb.webp"
+        }
+      ]
+    },
+    {
+      "id": "elixir_walls",
+      "title": "Elixir Wallpapers",
+      "cover_thumb": "elx_08_c9caa31c_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "elx_08_c9caa31c",
+          "title": "Tropical Sunset Lagoon",
+          "subtitle": "Project Elixir Cloud \u00b7 Scenic",
+          "resolution": "1440x2560",
+          "full_file": "elx_08_c9caa31c.webp",
+          "thumb_file": "elx_08_c9caa31c_thumb.webp"
+        }
+      ]
+    }
+  ]
+}
