@@ -479,6 +479,38 @@
       "cover_thumb": "elx_a17_cb_01_b6c1d946_thumb.webp",
       "wallpapers": [
         {
+          "id": "elixir_pastel_waves",
+          "title": "Elixir Pastel Waves",
+          "subtitle": "Android 17 Expressive \u00b7 Project Elixir",
+          "full_file": "elixir_pastel_waves.webp",
+          "thumb_file": "elixir_pastel_waves_thumb.webp",
+          "size_kb": 69
+        },
+        {
+          "id": "elixir_minimal_rings",
+          "title": "Elixir Minimal Rings",
+          "subtitle": "Android 17 Expressive \u00b7 Project Elixir",
+          "full_file": "elixir_minimal_rings.webp",
+          "thumb_file": "elixir_minimal_rings_thumb.webp",
+          "size_kb": 111
+        },
+        {
+          "id": "elixir_expressive_arch",
+          "title": "Elixir Expressive Arch",
+          "subtitle": "Android 17 Expressive \u00b7 Project Elixir",
+          "full_file": "elixir_expressive_arch.webp",
+          "thumb_file": "elixir_expressive_arch_thumb.webp",
+          "size_kb": 106
+        },
+        {
+          "id": "elixir_layered_curves",
+          "title": "Elixir Layered Curves",
+          "subtitle": "Android 17 Expressive \u00b7 Project Elixir",
+          "full_file": "elixir_layered_curves.webp",
+          "thumb_file": "elixir_layered_curves_thumb.webp",
+          "size_kb": 124
+        },
+        {
           "id": "a17_cb_01",
           "title": "Android 17 Expressive",
           "subtitle": "Curated Expressive M3E \u2022 Depth Ready \u00b7 Project Elixir \u2022 Android 17",
