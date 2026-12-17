@@ -1,10 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "base_url": "https://raw.githubusercontent.com/Tree-Junkyard/wall/main/",
   "collections": [
     {
       "id": "a17_depth",
       "title": "Android 17 Depth",
+      "priority": 100,
       "cover_thumb": "elx_01_691a6cb0_thumb.webp",
       "wallpapers": [
         {
@@ -38,12 +39,313 @@
           "resolution": "1440x2556",
           "full_file": "elx_05_171b832e.webp",
           "thumb_file": "elx_05_171b832e_thumb.webp"
+        },
+        {
+          "id": "elixir_wp_01_001_093758_gallery_175929171",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1107x2400",
+          "size_kb": 64,
+          "full_file": "elx_elixir_wp_01_001_093758_gall_fff03081.webp",
+          "thumb_file": "elx_elixir_wp_01_001_093758_gall_fff03081_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_01_001_093758_gall_fff03081"
+        },
+        {
+          "id": "elixir_wp_02_0808_154705_gallery_17546482",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1107x2400",
+          "size_kb": 76,
+          "full_file": "elx_elixir_wp_02_0808_154705_gal_669f02d0.webp",
+          "thumb_file": "elx_elixir_wp_02_0808_154705_gal_669f02d0_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_02_0808_154705_gal_669f02d0"
+        },
+        {
+          "id": "elixir_wp_03_093410_gallery_1760414689495",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1107x2400",
+          "size_kb": 145,
+          "full_file": "elx_elixir_wp_03_093410_gallery__03d27a17.webp",
+          "thumb_file": "elx_elixir_wp_03_093410_gallery__03d27a17_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_03_093410_gallery_03d27a17"
+        },
+        {
+          "id": "elixir_wp_04_131225_gallery_1758717853953",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1107x2400",
+          "size_kb": 173,
+          "full_file": "elx_elixir_wp_04_131225_gallery__06b72ba0.webp",
+          "thumb_file": "elx_elixir_wp_04_131225_gallery__06b72ba0_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_04_131225_gallery_06b72ba0"
+        },
+        {
+          "id": "elixir_wp_05_2062575750778716160",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1080x2160",
+          "size_kb": 117,
+          "full_file": "elx_elixir_wp_05_206257575077871_925dd58e.webp",
+          "thumb_file": "elx_elixir_wp_05_206257575077871_925dd58e_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_05_206257575077871_925dd58e"
+        },
+        {
+          "id": "elixir_wp_06_566695203_17928414381108017_",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1103x2400",
+          "size_kb": 177,
+          "full_file": "elx_elixir_wp_06_566695203_17928_38ae3c66.webp",
+          "thumb_file": "elx_elixir_wp_06_566695203_17928_38ae3c66_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_06_566695203_17928_38ae3c66"
+        },
+        {
+          "id": "elixir_wp_07_5_6328038602987012657",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1136x2400",
+          "size_kb": 54,
+          "full_file": "elx_elixir_wp_07_5_6328038602987_3f78c186.webp",
+          "thumb_file": "elx_elixir_wp_07_5_6328038602987_3f78c186_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_07_5_6328038602987_3f78c186"
+        },
+        {
+          "id": "elixir_wp_08_89784124",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1107x2400",
+          "size_kb": 86,
+          "full_file": "elx_elixir_wp_08_89784124_7483b340.webp",
+          "thumb_file": "elx_elixir_wp_08_89784124_7483b340_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_08_89784124_7483b340"
+        },
+        {
+          "id": "elixir_wp_09_cartoon_blue",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1200x2400",
+          "size_kb": 149,
+          "full_file": "elx_elixir_wp_09_cartoon_blue_eb109980.webp",
+          "thumb_file": "elx_elixir_wp_09_cartoon_blue_eb109980_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_09_cartoon_blue_eb109980"
+        },
+        {
+          "id": "elixir_wp_10_cool_girl",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1345x2400",
+          "size_kb": 366,
+          "full_file": "elx_elixir_wp_10_cool_girl_6664e56c.webp",
+          "thumb_file": "elx_elixir_wp_10_cool_girl_6664e56c_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_10_cool_girl_6664e56c"
+        },
+        {
+          "id": "elixir_wp_11_cutepuppyorange",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1350x2400",
+          "size_kb": 200,
+          "full_file": "elx_elixir_wp_11_cutepuppyorange_e9b5e55e.webp",
+          "thumb_file": "elx_elixir_wp_11_cutepuppyorange_e9b5e55e_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_11_cutepuppyorange_e9b5e55e"
+        },
+        {
+          "id": "elixir_wp_12_girlred_techdroider",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "821x1915",
+          "size_kb": 83,
+          "full_file": "elx_elixir_wp_12_girlred_techdro_264b1edf.webp",
+          "thumb_file": "elx_elixir_wp_12_girlred_techdro_264b1edf_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_12_girlred_techdro_264b1edf"
+        },
+        {
+          "id": "elixir_wp_13_greendope",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1066x2400",
+          "size_kb": 261,
+          "full_file": "elx_elixir_wp_13_greendope_11820ed9.webp",
+          "thumb_file": "elx_elixir_wp_13_greendope_11820ed9_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_13_greendope_11820ed9"
+        },
+        {
+          "id": "elixir_wp_14_hexed_purple_td",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "821x1915",
+          "size_kb": 138,
+          "full_file": "elx_elixir_wp_14_hexed_purple_td_b2dc6bd6.webp",
+          "thumb_file": "elx_elixir_wp_14_hexed_purple_td_b2dc6bd6_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_14_hexed_purple_td_b2dc6bd6"
+        },
+        {
+          "id": "elixir_wp_15_hexed_red_duo",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1024x1536",
+          "size_kb": 146,
+          "full_file": "elx_elixir_wp_15_hexed_red_duo_d1a2e4f1.webp",
+          "thumb_file": "elx_elixir_wp_15_hexed_red_duo_d1a2e4f1_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_15_hexed_red_duo_d1a2e4f1"
+        },
+        {
+          "id": "elixir_wp_16_img_0434",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1119x2400",
+          "size_kb": 77,
+          "full_file": "elx_elixir_wp_16_img_0434_40472b88.webp",
+          "thumb_file": "elx_elixir_wp_16_img_0434_40472b88_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_16_img_0434_40472b88"
+        },
+        {
+          "id": "elixir_wp_17_img_0437",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1104x2400",
+          "size_kb": 436,
+          "full_file": "elx_elixir_wp_17_img_0437_b958d29c.webp",
+          "thumb_file": "elx_elixir_wp_17_img_0437_b958d29c_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_17_img_0437_b958d29c"
+        },
+        {
+          "id": "elixir_wp_18_img_20250819_204619_811",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1028x2400",
+          "size_kb": 341,
+          "full_file": "elx_elixir_wp_18_img_20250819_20_113dd738.webp",
+          "thumb_file": "elx_elixir_wp_18_img_20250819_20_113dd738_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_18_img_20250819_20_113dd738"
+        },
+        {
+          "id": "elixir_wp_19_img_20250820_095533_189_1755",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1106x2400",
+          "size_kb": 342,
+          "full_file": "elx_elixir_wp_19_img_20250820_09_884517fc.webp",
+          "thumb_file": "elx_elixir_wp_19_img_20250820_09_884517fc_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_19_img_20250820_09_884517fc"
+        },
+        {
+          "id": "elixir_wp_20_img_20251221_211724_171",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1108x2400",
+          "size_kb": 71,
+          "full_file": "elx_elixir_wp_20_img_20251221_21_155f2fe0.webp",
+          "thumb_file": "elx_elixir_wp_20_img_20251221_21_155f2fe0_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_20_img_20251221_21_155f2fe0"
+        },
+        {
+          "id": "elixir_wp_21_img_20260223_163950_487",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1104x2400",
+          "size_kb": 520,
+          "full_file": "elx_elixir_wp_21_img_20260223_16_1f2ad847.webp",
+          "thumb_file": "elx_elixir_wp_21_img_20260223_16_1f2ad847_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_21_img_20260223_16_1f2ad847"
+        },
+        {
+          "id": "elixir_wp_22_img_20260425_171634_462",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1080x2400",
+          "size_kb": 81,
+          "full_file": "elx_elixir_wp_22_img_20260425_17_144d1b2e.webp",
+          "thumb_file": "elx_elixir_wp_22_img_20260425_17_144d1b2e_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_22_img_20260425_17_144d1b2e"
+        },
+        {
+          "id": "elixir_wp_23_photofix_1692465943119",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1082x2400",
+          "size_kb": 82,
+          "full_file": "elx_elixir_wp_23_photofix_169246_c17375d6.webp",
+          "thumb_file": "elx_elixir_wp_23_photofix_169246_c17375d6_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_23_photofix_169246_c17375d6"
+        },
+        {
+          "id": "elixir_wp_24_purplegirl_deptheffect",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "736x1700",
+          "size_kb": 106,
+          "full_file": "elx_elixir_wp_24_purplegirl_dept_cfc73fd4.webp",
+          "thumb_file": "elx_elixir_wp_24_purplegirl_dept_cfc73fd4_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_24_purplegirl_dept_cfc73fd4"
+        },
+        {
+          "id": "elixir_wp_25_spidermannewx",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "1200x2400",
+          "size_kb": 115,
+          "full_file": "elx_elixir_wp_25_spidermannewx_0e8e063e.webp",
+          "thumb_file": "elx_elixir_wp_25_spidermannewx_0e8e063e_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_25_spidermannewx_0e8e063e"
+        },
+        {
+          "id": "elixir_wp_26_super_saiyan_god_goku",
+          "title": "Android 17 Depth",
+          "subtitle": "Expressive Depth Edition \u00b7 Curated for Project Elixir v7.0",
+          "resolution": "821x1915",
+          "size_kb": 155,
+          "full_file": "elx_elixir_wp_26_super_saiyan_go_c22fd0af.webp",
+          "thumb_file": "elx_elixir_wp_26_super_saiyan_go_c22fd0af_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_wp_26_super_saiyan_go_c22fd0af"
+        },
+        {
+          "id": "elx_ok_01_691a6cb0",
+          "title": "Nimbus Horizon Depth",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1440x3121",
+          "size_kb": 122,
+          "full_file": "elx_ok_01_691a6cb0.webp",
+          "thumb_file": "elx_ok_01_691a6cb0_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_01_691a6cb0"
+        },
+        {
+          "id": "elx_ok_02_3f42318b",
+          "title": "Coral Studio Duo",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1440x3176",
+          "size_kb": 549,
+          "full_file": "elx_ok_02_3f42318b.webp",
+          "thumb_file": "elx_ok_02_3f42318b_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_02_3f42318b"
+        },
+        {
+          "id": "elx_ok_03_85d708b5",
+          "title": "Magenta Silhouette",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1024x2048",
+          "size_kb": 54,
+          "full_file": "elx_ok_03_85d708b5.webp",
+          "thumb_file": "elx_ok_03_85d708b5_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_03_85d708b5"
+        },
+        {
+          "id": "elx_ok_04_171b832e",
+          "title": "Cobalt Aura Art",
+          "subtitle": "Project Elixir Cloud \u00b7 Depth",
+          "resolution": "1440x2556",
+          "size_kb": 176,
+          "full_file": "elx_ok_04_171b832e.webp",
+          "thumb_file": "elx_ok_04_171b832e_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_04_171b832e"
         }
       ]
     },
     {
       "id": "elixir_automotive_retro",
       "title": "Automotive & Retro",
+      "priority": 101,
       "cover_thumb": "elx_06_265089be_thumb.webp",
       "wallpapers": [
         {
@@ -61,12 +363,33 @@
           "resolution": "1440x2880",
           "full_file": "elx_07_8a8b589d.webp",
           "thumb_file": "elx_07_8a8b589d_thumb.webp"
+        },
+        {
+          "id": "elx_ok_05_265089be",
+          "title": "Track Coupe Obsidian",
+          "subtitle": "Project Elixir Cloud \u00b7 Automotive",
+          "resolution": "1440x3200",
+          "size_kb": 238,
+          "full_file": "elx_ok_05_265089be.webp",
+          "thumb_file": "elx_ok_05_265089be_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_05_265089be"
+        },
+        {
+          "id": "elx_ok_06_8a8b589d",
+          "title": "Pastel Horizon Bus",
+          "subtitle": "Project Elixir Cloud \u00b7 Retro",
+          "resolution": "1440x2880",
+          "size_kb": 101,
+          "full_file": "elx_ok_06_8a8b589d.webp",
+          "thumb_file": "elx_ok_06_8a8b589d_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_06_8a8b589d"
         }
       ]
     },
     {
       "id": "elixir_walls",
       "title": "Elixir Wallpapers",
+      "priority": 102,
       "cover_thumb": "elx_08_c9caa31c_thumb.webp",
       "wallpapers": [
         {
@@ -76,6 +399,534 @@
           "resolution": "1440x2560",
           "full_file": "elx_08_c9caa31c.webp",
           "thumb_file": "elx_08_c9caa31c_thumb.webp"
+        },
+        {
+          "id": "e1",
+          "title": "Elixir Wallpapers",
+          "subtitle": "Photo by Elixir",
+          "resolution": "1440x3121",
+          "size_kb": 43,
+          "full_file": "elx_e1_fb7453e6.webp",
+          "thumb_file": "elx_e1_fb7453e6_thumb.webp",
+          "blur_res": "elx_blur_elx_e1_fb7453e6"
+        },
+        {
+          "id": "e2",
+          "title": "Elixir Wallpapers",
+          "subtitle": "Photo by Elixir",
+          "resolution": "1440x3121",
+          "size_kb": 18,
+          "full_file": "elx_e2_60d90c6e.webp",
+          "thumb_file": "elx_e2_60d90c6e_thumb.webp",
+          "blur_res": "elx_blur_elx_e2_60d90c6e"
+        },
+        {
+          "id": "e3",
+          "title": "Elixir Wallpapers",
+          "subtitle": "Photo by Elixir",
+          "resolution": "1440x3121",
+          "size_kb": 26,
+          "full_file": "elx_e3_7c8917b6.webp",
+          "thumb_file": "elx_e3_7c8917b6_thumb.webp",
+          "blur_res": "elx_blur_elx_e3_7c8917b6"
+        },
+        {
+          "id": "e4",
+          "title": "Elixir Wallpapers",
+          "subtitle": "Photo by Elixir",
+          "resolution": "1440x3200",
+          "size_kb": 53,
+          "full_file": "elx_e4_5d87e602.webp",
+          "thumb_file": "elx_e4_5d87e602_thumb.webp",
+          "blur_res": "elx_blur_elx_e4_5d87e602"
+        },
+        {
+          "id": "e5",
+          "title": "Elixir Wallpapers",
+          "subtitle": "Photo by Elixir",
+          "resolution": "1440x3202",
+          "size_kb": 36,
+          "full_file": "elx_e5_f077c4d4.webp",
+          "thumb_file": "elx_e5_f077c4d4_thumb.webp",
+          "blur_res": "elx_blur_elx_e5_f077c4d4"
+        },
+        {
+          "id": "e6",
+          "title": "Elixir Wallpapers",
+          "subtitle": "Photo by Elixir",
+          "resolution": "1080x2400",
+          "size_kb": 62,
+          "full_file": "elx_e6_026c3c10.webp",
+          "thumb_file": "elx_e6_026c3c10_thumb.webp",
+          "blur_res": "elx_blur_elx_e6_026c3c10"
+        },
+        {
+          "id": "elx_ok_07_c9caa31c",
+          "title": "Tropical Sunset Lagoon",
+          "subtitle": "Project Elixir Cloud \u00b7 Scenic",
+          "resolution": "1440x2560",
+          "size_kb": 761,
+          "full_file": "elx_ok_07_c9caa31c.webp",
+          "thumb_file": "elx_ok_07_c9caa31c_thumb.webp",
+          "blur_res": "elx_blur_elx_ok_07_c9caa31c"
+        }
+      ]
+    },
+    {
+      "id": "a17_cinnamon_bun",
+      "title": "Android 17 Expressive",
+      "priority": 103,
+      "cover_thumb": "elx_a17_cb_01_b6c1d946_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "a17_cb_01",
+          "title": "Android 17 Expressive",
+          "subtitle": "Curated Expressive M3E \u2022 Depth Ready \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 33,
+          "full_file": "elx_a17_cb_01_b6c1d946.webp",
+          "thumb_file": "elx_a17_cb_01_b6c1d946_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_cb_01_b6c1d946"
+        },
+        {
+          "id": "a17_cb_02",
+          "title": "Android 17 Expressive",
+          "subtitle": "Curated Expressive M3E \u2022 Depth Ready \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 48,
+          "full_file": "elx_a17_cb_02_82c5a9a7.webp",
+          "thumb_file": "elx_a17_cb_02_82c5a9a7_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_cb_02_82c5a9a7"
+        },
+        {
+          "id": "a17_cb_03",
+          "title": "Android 17 Expressive",
+          "subtitle": "Curated Expressive M3E \u2022 Depth Ready \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 20,
+          "full_file": "elx_a17_cb_03_fa862d16.webp",
+          "thumb_file": "elx_a17_cb_03_fa862d16_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_cb_03_fa862d16"
+        },
+        {
+          "id": "a17_cb_04",
+          "title": "Android 17 Expressive",
+          "subtitle": "Curated Expressive M3E \u2022 Depth Ready \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 28,
+          "full_file": "elx_a17_cb_04_050a04c4.webp",
+          "thumb_file": "elx_a17_cb_04_050a04c4_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_cb_04_050a04c4"
+        }
+      ]
+    },
+    {
+      "id": "a17_expressive_black",
+      "title": "Android 17 Expressive Black",
+      "priority": 104,
+      "cover_thumb": "elx_a17_exp_01_71485942_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "a17_exp_01",
+          "title": "Android 17 Expressive Black",
+          "subtitle": "Pitch-black & expressive shapes \u2022 Low-GPU WebP \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 35,
+          "full_file": "elx_a17_exp_01_71485942.webp",
+          "thumb_file": "elx_a17_exp_01_71485942_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_exp_01_71485942"
+        },
+        {
+          "id": "a17_exp_02",
+          "title": "Android 17 Expressive Black",
+          "subtitle": "Pitch-black & expressive shapes \u2022 Low-GPU WebP \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 47,
+          "full_file": "elx_a17_exp_02_ff111171.webp",
+          "thumb_file": "elx_a17_exp_02_ff111171_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_exp_02_ff111171"
+        },
+        {
+          "id": "a17_exp_03",
+          "title": "Android 17 Expressive Black",
+          "subtitle": "Pitch-black & expressive shapes \u2022 Low-GPU WebP \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 29,
+          "full_file": "elx_a17_exp_03_8d86b653.webp",
+          "thumb_file": "elx_a17_exp_03_8d86b653_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_exp_03_8d86b653"
+        },
+        {
+          "id": "a17_exp_04",
+          "title": "Android 17 Expressive Black",
+          "subtitle": "Pitch-black & expressive shapes \u2022 Low-GPU WebP \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 22,
+          "full_file": "elx_a17_exp_04_058e607d.webp",
+          "thumb_file": "elx_a17_exp_04_058e607d_thumb.webp",
+          "blur_res": "elx_blur_elx_a17_exp_04_058e607d"
+        }
+      ]
+    },
+    {
+      "id": "iOS_inspired_walls_title",
+      "title": "Android 16 Depth Wallpapers",
+      "priority": 105,
+      "cover_thumb": "elx_w1_a448d4d3_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "w1",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 90,
+          "full_file": "elx_w1_a448d4d3.webp",
+          "thumb_file": "elx_w1_a448d4d3_thumb.webp",
+          "blur_res": "elx_blur_elx_w1_a448d4d3"
+        },
+        {
+          "id": "w2",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 120,
+          "full_file": "elx_w2_9a07e13e.webp",
+          "thumb_file": "elx_w2_9a07e13e_thumb.webp",
+          "blur_res": "elx_blur_elx_w2_9a07e13e"
+        },
+        {
+          "id": "w3",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 288,
+          "full_file": "elx_w3_42a63274.webp",
+          "thumb_file": "elx_w3_42a63274_thumb.webp",
+          "blur_res": "elx_blur_elx_w3_42a63274"
+        },
+        {
+          "id": "w4",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 118,
+          "full_file": "elx_w4_da1fea98.webp",
+          "thumb_file": "elx_w4_da1fea98_thumb.webp",
+          "blur_res": "elx_blur_elx_w4_da1fea98"
+        },
+        {
+          "id": "w5",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 96,
+          "full_file": "elx_w5_39919c56.webp",
+          "thumb_file": "elx_w5_39919c56_thumb.webp",
+          "blur_res": "elx_blur_elx_w5_39919c56"
+        },
+        {
+          "id": "w6",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 69,
+          "full_file": "elx_w6_15e5e062.webp",
+          "thumb_file": "elx_w6_15e5e062_thumb.webp",
+          "blur_res": "elx_blur_elx_w6_15e5e062"
+        },
+        {
+          "id": "w7",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 147,
+          "full_file": "elx_w7_90646e0f.webp",
+          "thumb_file": "elx_w7_90646e0f_thumb.webp",
+          "blur_res": "elx_blur_elx_w7_90646e0f"
+        },
+        {
+          "id": "w8",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 102,
+          "full_file": "elx_w8_d826316b.webp",
+          "thumb_file": "elx_w8_d826316b_thumb.webp",
+          "blur_res": "elx_blur_elx_w8_d826316b"
+        },
+        {
+          "id": "w9",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 156,
+          "full_file": "elx_w9_144730be.webp",
+          "thumb_file": "elx_w9_144730be_thumb.webp",
+          "blur_res": "elx_blur_elx_w9_144730be"
+        },
+        {
+          "id": "w10",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 109,
+          "full_file": "elx_w10_25855eb7.webp",
+          "thumb_file": "elx_w10_25855eb7_thumb.webp",
+          "blur_res": "elx_blur_elx_w10_25855eb7"
+        },
+        {
+          "id": "w11",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 127,
+          "full_file": "elx_w11_cccc8a56.webp",
+          "thumb_file": "elx_w11_cccc8a56_thumb.webp",
+          "blur_res": "elx_blur_elx_w11_cccc8a56"
+        },
+        {
+          "id": "w12",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 101,
+          "full_file": "elx_w12_8bf9e2ad.webp",
+          "thumb_file": "elx_w12_8bf9e2ad_thumb.webp",
+          "blur_res": "elx_blur_elx_w12_8bf9e2ad"
+        },
+        {
+          "id": "w13",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 73,
+          "full_file": "elx_w13_8a7b7845.webp",
+          "thumb_file": "elx_w13_8a7b7845_thumb.webp",
+          "blur_res": "elx_blur_elx_w13_8a7b7845"
+        },
+        {
+          "id": "w14",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 113,
+          "full_file": "elx_w14_2fc02d1a.webp",
+          "thumb_file": "elx_w14_2fc02d1a_thumb.webp",
+          "blur_res": "elx_blur_elx_w14_2fc02d1a"
+        },
+        {
+          "id": "w15",
+          "title": "Depth wallpapers",
+          "subtitle": "by Open Community",
+          "resolution": "1080x2400",
+          "size_kb": 87,
+          "full_file": "elx_w15_05efced1.webp",
+          "thumb_file": "elx_w15_05efced1_thumb.webp",
+          "blur_res": "elx_blur_elx_w15_05efced1"
+        }
+      ]
+    },
+    {
+      "id": "elixir_black",
+      "title": "Elixir Black Edition",
+      "priority": 106,
+      "cover_thumb": "elx_elixir_blk_01_ab334c5c_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "elixir_blk_01",
+          "title": "Elixir Black Edition",
+          "subtitle": "Subtle Elixir branding \u2022 AMOLED optimized \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 12,
+          "full_file": "elx_elixir_blk_01_ab334c5c.webp",
+          "thumb_file": "elx_elixir_blk_01_ab334c5c_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_blk_01_ab334c5c"
+        },
+        {
+          "id": "elixir_blk_02",
+          "title": "Elixir Black Edition",
+          "subtitle": "Subtle Elixir branding \u2022 AMOLED optimized \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 135,
+          "full_file": "elx_elixir_blk_02_d21df3d2.webp",
+          "thumb_file": "elx_elixir_blk_02_d21df3d2_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_blk_02_d21df3d2"
+        },
+        {
+          "id": "elixir_blk_03",
+          "title": "Elixir Black Edition",
+          "subtitle": "Subtle Elixir branding \u2022 AMOLED optimized \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 11,
+          "full_file": "elx_elixir_blk_03_8c5f5fb3.webp",
+          "thumb_file": "elx_elixir_blk_03_8c5f5fb3_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_blk_03_8c5f5fb3"
+        },
+        {
+          "id": "elixir_blk_04",
+          "title": "Elixir Black Edition",
+          "subtitle": "Subtle Elixir branding \u2022 AMOLED optimized \u00b7 Project Elixir \u2022 Android 17",
+          "resolution": "1080x2400",
+          "size_kb": 10,
+          "full_file": "elx_elixir_blk_04_7e682a54.webp",
+          "thumb_file": "elx_elixir_blk_04_7e682a54_thumb.webp",
+          "blur_res": "elx_blur_elx_elixir_blk_04_7e682a54"
+        }
+      ]
+    },
+    {
+      "id": "Nothing",
+      "title": "Nothing",
+      "priority": 107,
+      "cover_thumb": "elx_wallpaper1_f16f556e_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "wallpaper1",
+          "title": "Flower (blue)",
+          "subtitle": "Blue flower, shot behind glass on a red background",
+          "resolution": "1242x2760",
+          "size_kb": 134,
+          "full_file": "elx_wallpaper1_f16f556e.webp",
+          "thumb_file": "elx_wallpaper1_f16f556e_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper1_f16f556e"
+        },
+        {
+          "id": "wallpaper2",
+          "title": "Flower (purple)",
+          "subtitle": "Purple flower, shot behind glass on a white background",
+          "resolution": "1242x2760",
+          "size_kb": 210,
+          "full_file": "elx_wallpaper2_4fa66721.webp",
+          "thumb_file": "elx_wallpaper2_4fa66721_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper2_4fa66721"
+        },
+        {
+          "id": "wallpaper3",
+          "title": "Abstract (multicolour)",
+          "subtitle": "Red dots, shot behind glass on a black and white background",
+          "resolution": "1242x2760",
+          "size_kb": 69,
+          "full_file": "elx_wallpaper3_728a356a.webp",
+          "thumb_file": "elx_wallpaper3_728a356a_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper3_728a356a"
+        },
+        {
+          "id": "wallpaper4",
+          "title": "Dog (black)",
+          "subtitle": "Black dog, shot behind glass on a white background",
+          "resolution": "1242x2760",
+          "size_kb": 89,
+          "full_file": "elx_wallpaper4_0ea615ac.webp",
+          "thumb_file": "elx_wallpaper4_0ea615ac_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper4_0ea615ac"
+        },
+        {
+          "id": "wallpaper5",
+          "title": "Nothing Dot Parallax (black)",
+          "subtitle": "Collection of wallpapers from nothingOS 1.5",
+          "resolution": "1080x2396",
+          "size_kb": 264,
+          "full_file": "elx_wallpaper5_60a54fbd.webp",
+          "thumb_file": "elx_wallpaper5_60a54fbd_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper5_60a54fbd"
+        },
+        {
+          "id": "wallpaper6",
+          "title": "Nothing Dot Parallax (grey)",
+          "subtitle": "Collection of wallpapers from nothingOS 1.5",
+          "resolution": "1080x2396",
+          "size_kb": 370,
+          "full_file": "elx_wallpaper6_6fd69ea9.webp",
+          "thumb_file": "elx_wallpaper6_6fd69ea9_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper6_6fd69ea9"
+        },
+        {
+          "id": "wallpaper7",
+          "title": "Nothing Persona (black)",
+          "subtitle": "Collection of wallpapers from nothingOS 1.5",
+          "resolution": "1080x2396",
+          "size_kb": 76,
+          "full_file": "elx_wallpaper7_59aa45c9.webp",
+          "thumb_file": "elx_wallpaper7_59aa45c9_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper7_59aa45c9"
+        },
+        {
+          "id": "wallpaper8",
+          "title": "Nothing Persona (white)",
+          "subtitle": "Collection of wallpapers from nothingOS 1.5",
+          "resolution": "1080x2396",
+          "size_kb": 89,
+          "full_file": "elx_wallpaper8_3aa5de6c.webp",
+          "thumb_file": "elx_wallpaper8_3aa5de6c_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper8_3aa5de6c"
+        },
+        {
+          "id": "wallpaper9",
+          "title": "Nothing Shapes (black)",
+          "subtitle": "Collection of wallpapers from nothingOS 1.5",
+          "resolution": "1080x2396",
+          "size_kb": 112,
+          "full_file": "elx_wallpaper9_357ab507.webp",
+          "thumb_file": "elx_wallpaper9_357ab507_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper9_357ab507"
+        },
+        {
+          "id": "wallpaper10",
+          "title": "Nothing Shapes (white)",
+          "subtitle": "Collection of wallpapers from nothingOS 1.5",
+          "resolution": "1080x2396",
+          "size_kb": 123,
+          "full_file": "elx_wallpaper10_1d476ed9.webp",
+          "thumb_file": "elx_wallpaper10_1d476ed9_thumb.webp",
+          "blur_res": "elx_blur_elx_wallpaper10_1d476ed9"
+        }
+      ]
+    },
+    {
+      "id": "Pixel Superfans",
+      "title": "Pixel Wallpapers",
+      "priority": 108,
+      "cover_thumb": "elx_linda_jiang_c1d47401_thumb.webp",
+      "wallpapers": [
+        {
+          "id": "linda_jiang",
+          "title": "Floral Painting",
+          "subtitle": "Created by Linda Jiang, an industrial design manager on the Pixel team, created this wallpaper by combining the Rose colour's floral inspiration with her hobby of plein-air painting. For Linda, design is a passion that stemmed from her love for traditional and contemporary fine art, and she finds it exciting to blend the two worlds together in this unique way. As the lead industrial designer on Pixel 8 and Pixel 8 Pro, Linda loved being part of the incredible journey it took to bring these products to life. Her favourite part of the design process is when she gets to hold the first working prototype, while reminiscing back to the initial concept sketch.",
+          "resolution": "1440x1044",
+          "size_kb": 136,
+          "full_file": "elx_linda_jiang_c1d47401.webp",
+          "thumb_file": "elx_linda_jiang_c1d47401_thumb.webp",
+          "blur_res": "elx_blur_elx_linda_jiang_c1d47401"
+        },
+        {
+          "id": "rachael_roberts",
+          "title": "Green Carpet",
+          "subtitle": "Rachael has been part of the Pixel team since day one. As a product design architect, she is responsible for crafting every visible surface on the phone, working with designers and engineers to balance aesthetics and engineering. On Pixel 8 Pro, Rachael refined the surfaces and details through hundreds of iterations and prototypes, developing a beautiful phone that could be manufactured at scale.\n\nOutside of work, Rachael is a mum to three young children and an avid photographer. She loves to capture the unseen of everyday life, looking into reflections and seeing the beauty in the abstract. Rachael used her Pixel 7 Pro to capture this wallpaper close to her home in England \u2013 summer sun streams through ancient trees onto a delicate green carpet floating on the water.",
+          "resolution": "1440x1084",
+          "size_kb": 831,
+          "full_file": "elx_rachael_roberts_8a925e45.webp",
+          "thumb_file": "elx_rachael_roberts_8a925e45_thumb.webp",
+          "blur_res": "elx_blur_elx_rachael_roberts_8a925e45"
+        },
+        {
+          "id": "jess_ng",
+          "title": "Reflection of the Sky on a Cloudless Day",
+          "subtitle": "As a CMF design manager for Pixel phones and accessories, Jess's favourite part of the design process is thinking through different scenarios and reconsidering pieces of the puzzle until everything comes together in harmony. Outside of work, Jess finds every chance to be out in the wild, especially near water. Which explains why Bay was inspired by the reflection of the sky on a cloudless day, restoring a sense of hope and optimism.",
+          "resolution": "1440x1044",
+          "size_kb": 350,
+          "full_file": "elx_jess_ng_31551110.webp",
+          "thumb_file": "elx_jess_ng_31551110_thumb.webp",
+          "blur_res": "elx_blur_elx_jess_ng_31551110"
+        },
+        {
+          "id": "yeongkeun_jeong",
+          "title": "Symphony of 30",
+          "subtitle": "Yeongkeun, an industrial designer by day and a ceramist by night, enchants the world with his ceramic works. His journey begins with playful test tiles, their unglazed surfaces revealing the raw tactility of clay. Experimenting with blends of raw materials and stains, he found inspiration in the Pixel 8 series's color scheme, creating a symphony of 30 test tiles, each a unique expression of his artistry.",
+          "resolution": "1440x1044",
+          "size_kb": 83,
+          "full_file": "elx_yeongkeun_jeong_3dc27ecb.webp",
+          "thumb_file": "elx_yeongkeun_jeong_3dc27ecb_thumb.webp",
+          "blur_res": "elx_blur_elx_yeongkeun_jeong_3dc27ecb"
         }
       ]
     }
