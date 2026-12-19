@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Elixir Wallpapers">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F7F4"/>
+      <stop offset="100%" stop-color="#E9F1EC"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#8C4A27" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8C4A27" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="92%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#64B5F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#64B5F6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="8" y="8" width="1264" height="344" rx="34" fill="url(#bgGrad)" stroke="rgba(15,35,28,0.08)" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1264" height="344" rx="34" fill="url(#glowA)"/>
+  <rect x="8" y="8" width="1264" height="344" rx="34" fill="url(#glowB)"/>
+
+  <!-- Decorative Android 17 Expressive Scallop Ring -->
+  <g transform="translate(1070,180)" opacity="0.92">
+    <circle cx="0" cy="0" r="92" fill="#FFFFFF" stroke="rgba(15,35,28,0.08)" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#8C4A27" stroke-width="3.2" stroke-dasharray="14 10" opacity="0.65"/>
+    <circle cx="0" cy="0" r="34" fill="#8C4A27" opacity="0.20"/>
+    <circle cx="0" cy="0" r="14" fill="#8C4A27"/>
+  </g>
+
+  <!-- Eyebrow Pill -->
+  <rect x="76" y="54" width="320" height="34" rx="17" fill="rgba(11,79,62,0.09)"/>
+  <circle cx="96" cy="71" r="5" fill="#8C4A27"/>
+  <text x="110" y="76" fill="#8C4A27" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.8">PROJECT ELIXIR v7.0 · CLOUD CATALOG</text>
+
+  <!-- Headline & Subtitle -->
+  <text x="76" y="162" fill="#111A17" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2">Elixir Wallpapers</text>
+  <text x="76" y="214" fill="#485852" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="21" font-weight="500">Curated Android 17 Depth, Expressive, AMOLED Black &amp; Scenic collections</text>
+
+  <!-- Expressive Feature Chips -->
+  <rect x="76" y="266" width="140" height="38" rx="19" fill="#F0F5F2" stroke="rgba(15,35,28,0.10)" stroke-width="1.2"/>
+  <circle cx="94" cy="285" r="4.5" fill="#8C4A27"/>
+  <text x="108" y="290" fill="#1B2C26" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="600">Depth Ready</text>
+  <rect x="230" y="266" width="142" height="38" rx="19" fill="#F0F5F2" stroke="rgba(15,35,28,0.10)" stroke-width="1.2"/>
+  <circle cx="248" cy="285" r="4.5" fill="#8C4A27"/>
+  <text x="262" y="290" fill="#1B2C26" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="600">AMOLED Black</text>
+  <rect x="386" y="266" width="150" height="38" rx="19" fill="#F0F5F2" stroke="rgba(15,35,28,0.10)" stroke-width="1.2"/>
+  <circle cx="404" cy="285" r="4.5" fill="#8C4A27"/>
+  <text x="418" y="290" fill="#1B2C26" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="600">Low-Size WebP</text>
+</svg>
